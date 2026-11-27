@@ -1,2 +1,5 @@
 # mesh-mill
-Lightweight Terraform utilities and helpers (mesh-mill)
+
+Lightweight `Terraform` utilities maintained by @rivenarchq.
+
+- Focus: Thinks in tables, ships in functions.
